@@ -3,10 +3,12 @@ assets/sfx/
 .sfx-cache/
 audio/events.json
 audio/mix.wav
-out/
+out/*
 !out/lookdev/
-!out/lookdev/plan.json
 !out/qa/
+out/lookdev/*
+out/qa/*
+!out/lookdev/plan.json
 !out/qa/plan.json
 *.mp4
 .tts-cache.json

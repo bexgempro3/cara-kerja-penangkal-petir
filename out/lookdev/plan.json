@@ -1,0 +1,22 @@
+{
+  "size": "720x1280",
+  "quality": 90,
+  "lookdev": {
+    "out": "out/lookdev",
+    "frames": [4.0, 35.8, 52.95, 86.8]
+  },
+  "assets": [
+    {
+      "asset": "lightning_rod",
+      "sheet": "out/lookdev/assets-lightning_rod.jpg",
+      "views": ["front", "three-quarter", "side", "detail"],
+      "scale": 0.65
+    },
+    {
+      "asset": "grounding_assembly",
+      "sheet": "out/lookdev/assets-grounding_assembly.jpg",
+      "views": ["front", "three-quarter", "side", "detail"],
+      "scale": 0.65
+    }
+  ]
+}
