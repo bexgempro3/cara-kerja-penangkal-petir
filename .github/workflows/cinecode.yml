@@ -22,6 +22,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: npm install --no-audit --no-fund
       - run: npx playwright-core install chromium-headless-shell
       - run: node tools/cinecode/still.mjs . --plan out/lookdev/plan.json --angle swiftshader
@@ -44,6 +45,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install numpy scipy soundfile
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: npm install --no-audit --no-fund
       - run: npx playwright-core install chromium-headless-shell
       - name: Download CC0 SFX & Build Mix
@@ -87,6 +89,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install numpy scipy soundfile
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: npm install --no-audit --no-fund
       - run: npx playwright-core install chromium-headless-shell
       - name: Prepare Audio Mix & Compute 16-Chunk Matrix
@@ -138,6 +141,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: npm install --no-audit --no-fund
       - run: npx playwright-core install chromium-headless-shell
       - run: |
@@ -165,6 +169,7 @@ jobs:
           path: artifacts
       - name: Concatenate Chunks, Two-Pass Loudnorm & Verify
         run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
           mkdir -p out
           ls -1 artifacts/chunk-*/chunk_*.mp4 | sort | sed "s/^/file '/;s/$/'/" > chunks.txt
           ffmpeg -y -loglevel error -f concat -safe 0 -i chunks.txt -c copy -movflags +faststart video_only.mp4
