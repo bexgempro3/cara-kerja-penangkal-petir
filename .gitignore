@@ -1,0 +1,13 @@
+node_modules/
+assets/sfx/
+.sfx-cache/
+audio/events.json
+audio/mix.wav
+out/
+!out/lookdev/
+!out/lookdev/plan.json
+!out/qa/
+!out/qa/plan.json
+*.mp4
+.tts-cache.json
+.groq-cache.json

@@ -1,0 +1,37 @@
+{
+  "voice": "Charon",
+  "defaultStyle": "calm, authoritative documentary tone, natural Indonesian cadence",
+  "scenes": [
+    {
+      "text": "Banyak orang mengira penangkal petir bertugas menolak petir menjauh dari bangunan. Faktanya, ia justru menyediakan jalur paling mudah agar petir bisa lewat dengan aman."
+    },
+    {
+      "text": "Saat badai terbentuk, pergerakan es di dalam awan memisahkan muatan listrik. Muatan positif terdorong ke puncak, sementara muatan negatif menumpuk padat di dasar awan."
+    },
+    {
+      "text": "Muatan negatif di langit ini menarik muatan positif dari bumi untuk naik ke permukaan atap, lalu berkumpul rapat di ujung runcing batang tembaga yang disebut finial."
+    },
+    {
+      "style": "slightly tense, measured documentary pace",
+      "text": "Begitu medan listrik menembus batas udara, rintisan muatan negatif melangkah turun dari awan, disambut pita muatan positif yang menjulur naik dari ujung finial."
+    },
+    {
+      "style": "crisp, impactful documentary tone",
+      "text": "Saat keduanya bertemu, tercipta sambaran balik berarus puluhan ribu ampere. Alih-alih menghantam atap, energi ini langsung terkunci ke ujung tembaga."
+    },
+    {
+      "style": "calm, steady explanatory tone",
+      "text": "Arus raksasa mengalir cepat menuruni kabel tembaga di sisi luar dinding yang hambatannya sangat rendah. Sementara itu, ruang kerja dan instalasi listrik di dalam rumah tetap aman tak tersentuh."
+    },
+    {
+      "text": "Dari dinding luar, arus melewati bak kontrol lalu menghujam lurus ke batang arde yang tertanam jauh di lapisan tanah lembap."
+    },
+    {
+      "text": "Di dalam bumi, energi listrik menyebar ke segala arah hingga dinetralkan sepenuhnya oleh muatan tanah yang luas."
+    },
+    {
+      "style": "warm, resolved documentary closing",
+      "text": "Jadi, penangkal petir tidak melawan alam. Tiga bagian utamanya—ujung finial, kabel penyalur, dan batang arde—bekerja sebagai jalan tol aman dari langit ke bumi."
+    }
+  ]
+}

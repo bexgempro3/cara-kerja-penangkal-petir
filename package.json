@@ -1,0 +1,12 @@
+{
+  "name": "cara-kerja-penangkal-petir",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@fontsource/plus-jakarta-sans": "^5.2.5",
+    "playwright-core": "^1.50.0",
+    "three": "^0.172.0"
+  }
+}

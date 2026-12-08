@@ -1,0 +1,43 @@
+[
+  {
+    "name": "wind_trees",
+    "url": "https://cdn.freesound.org/previews/381/381153_7031286-hq.mp3",
+    "trim": "0:20",
+    "out": "assets/sfx/wind_trees.wav"
+  },
+  {
+    "name": "calm_birds",
+    "url": "https://cdn.freesound.org/previews/712/712549_15101941-hq.mp3",
+    "trim": "0:15",
+    "out": "assets/sfx/calm_birds.wav"
+  },
+  {
+    "name": "heavy_rain",
+    "url": "https://cdn.freesound.org/previews/467/467326_6597506-hq.mp3",
+    "trim": "0:22",
+    "out": "assets/sfx/heavy_rain.wav"
+  },
+  {
+    "name": "thunder_distant",
+    "url": "https://cdn.freesound.org/previews/234/234536_4238641-hq.mp3",
+    "trim": "0:10",
+    "out": "assets/sfx/thunder_distant.wav"
+  },
+  {
+    "name": "thunder_close",
+    "url": "https://cdn.freesound.org/previews/505/505113_9395330-hq.mp3",
+    "trim": "0:8",
+    "out": "assets/sfx/thunder_close.wav"
+  },
+  {
+    "name": "electric_zap",
+    "url": "https://cdn.freesound.org/previews/512/512471_7372230-hq.mp3",
+    "out": "assets/sfx/electric_zap.wav"
+  },
+  {
+    "name": "electric_arc",
+    "url": "https://cdn.freesound.org/previews/341/341611_5939807-hq.mp3",
+    "trim": "0:6",
+    "out": "assets/sfx/electric_arc.wav"
+  }
+]

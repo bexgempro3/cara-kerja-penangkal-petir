@@ -1,0 +1,1709 @@
+{
+  "model": "whisper-large-v3",
+  "duration": 105.879994368,
+  "text": " Banyak orang mengira penangkal petir bertugas menolak petir menjauh dari bangunan. Faktanya, ia justru menyediakan jalur paling mudah agar petir bisa lewat dengan aman. Saat badai terbentuk, pergerakan es di dalam awan memisahkan muatan listrik. Muatan positif terdorong ke puncak, sementara muatan negatif menumpuk padat di dasar awan. Muatan negatif di langit ini menarik muatan positif dari bumi untuk naik ke permukaan atap, lalu berkumpul rapat di ujung runcing batang tembaga yang disebut finial. Begitu medan listrik menembus batas udara, rintisan muatan negatif melangkah turun dari awan, disambut pita muatan positif yang menjulur naik dari ujung finial. Saat keduanya bertemu, tercipta sambaran balik berarus puluhan ribu amper Alih-alih menghantam atap, energi ini langsung terkunci ke ujung tembaga Arus raksasa mengalir cepat menuruni kabel tembaga di sisi luar dinding yang hambatannya sangat rendah Sementara itu, ruang kerja dan instalasi listrik di dalam rumah tetap aman tak tersentuh Dari dinding luar, arus melewati bak kontrol, lalu menghujam lurus ke batang arde yang tertanam jauh di lapisan tanah lembab Di dalam bumi, energi listrik menyebar ke segala arah hingga dinetralkan sepenuhnya oleh muatan tanah yang luas Jadi, penangkal petir tidak melawan alam Tiga bagian utamanya, ujung finial, kabel penyalur, dan batang arde, bekerja sebagai jalan tol aman dari langit ke bumi",
+  "words": [
+    {
+      "word": "Banyak",
+      "start": 0,
+      "end": 0.36
+    },
+    {
+      "word": "orang",
+      "start": 0.36,
+      "end": 0.72
+    },
+    {
+      "word": "mengira",
+      "start": 0.72,
+      "end": 1.16
+    },
+    {
+      "word": "penangkal",
+      "start": 1.16,
+      "end": 2.18
+    },
+    {
+      "word": "petir",
+      "start": 2.18,
+      "end": 2.56
+    },
+    {
+      "word": "bertugas",
+      "start": 2.56,
+      "end": 3.18
+    },
+    {
+      "word": "menolak",
+      "start": 3.18,
+      "end": 3.72
+    },
+    {
+      "word": "petir",
+      "start": 3.72,
+      "end": 4.22
+    },
+    {
+      "word": "menjauh",
+      "start": 4.22,
+      "end": 4.92
+    },
+    {
+      "word": "dari",
+      "start": 4.92,
+      "end": 5.18
+    },
+    {
+      "word": "bangunan.",
+      "start": 5.18,
+      "end": 6.14
+    },
+    {
+      "word": "Faktanya,",
+      "start": 6.54,
+      "end": 7.82
+    },
+    {
+      "word": "ia",
+      "start": 7.82,
+      "end": 7.92
+    },
+    {
+      "word": "justru",
+      "start": 7.92,
+      "end": 8.3
+    },
+    {
+      "word": "menyediakan",
+      "start": 8.3,
+      "end": 8.88
+    },
+    {
+      "word": "jalur",
+      "start": 8.88,
+      "end": 9.44
+    },
+    {
+      "word": "paling",
+      "start": 9.44,
+      "end": 9.74
+    },
+    {
+      "word": "mudah",
+      "start": 9.74,
+      "end": 10.16
+    },
+    {
+      "word": "agar",
+      "start": 10.16,
+      "end": 10.68
+    },
+    {
+      "word": "petir",
+      "start": 10.68,
+      "end": 11.14
+    },
+    {
+      "word": "bisa",
+      "start": 11.14,
+      "end": 11.4
+    },
+    {
+      "word": "lewat",
+      "start": 11.4,
+      "end": 11.82
+    },
+    {
+      "word": "dengan",
+      "start": 11.82,
+      "end": 12.32
+    },
+    {
+      "word": "aman.",
+      "start": 12.32,
+      "end": 13.3
+    },
+    {
+      "word": "Saat",
+      "start": 14.04,
+      "end": 14.36
+    },
+    {
+      "word": "badai",
+      "start": 14.36,
+      "end": 14.9
+    },
+    {
+      "word": "terbentuk,",
+      "start": 14.9,
+      "end": 16.1
+    },
+    {
+      "word": "pergerakan",
+      "start": 16.1,
+      "end": 16.64
+    },
+    {
+      "word": "es",
+      "start": 16.64,
+      "end": 17
+    },
+    {
+      "word": "di",
+      "start": 17,
+      "end": 17.18
+    },
+    {
+      "word": "dalam",
+      "start": 17.18,
+      "end": 17.46
+    },
+    {
+      "word": "awan",
+      "start": 17.46,
+      "end": 17.86
+    },
+    {
+      "word": "memisahkan",
+      "start": 17.86,
+      "end": 18.78
+    },
+    {
+      "word": "muatan",
+      "start": 18.78,
+      "end": 19.08
+    },
+    {
+      "word": "listrik.",
+      "start": 19.08,
+      "end": 19.52
+    },
+    {
+      "word": "Muatan",
+      "start": 20.5,
+      "end": 20.8
+    },
+    {
+      "word": "positif",
+      "start": 20.8,
+      "end": 21.42
+    },
+    {
+      "word": "terdorong",
+      "start": 21.42,
+      "end": 21.9
+    },
+    {
+      "word": "ke",
+      "start": 21.9,
+      "end": 22.1
+    },
+    {
+      "word": "puncak,",
+      "start": 22.1,
+      "end": 23.12
+    },
+    {
+      "word": "sementara",
+      "start": 23.12,
+      "end": 23.34
+    },
+    {
+      "word": "muatan",
+      "start": 23.34,
+      "end": 23.8
+    },
+    {
+      "word": "negatif",
+      "start": 23.8,
+      "end": 24.36
+    },
+    {
+      "word": "menumpuk",
+      "start": 24.36,
+      "end": 25.02
+    },
+    {
+      "word": "padat",
+      "start": 25.02,
+      "end": 25.54
+    },
+    {
+      "word": "di",
+      "start": 25.54,
+      "end": 25.8
+    },
+    {
+      "word": "dasar",
+      "start": 25.8,
+      "end": 26.04
+    },
+    {
+      "word": "awan.",
+      "start": 26.04,
+      "end": 26.36
+    },
+    {
+      "word": "Muatan",
+      "start": 27.28,
+      "end": 27.62
+    },
+    {
+      "word": "negatif",
+      "start": 27.62,
+      "end": 28.06
+    },
+    {
+      "word": "di",
+      "start": 28.06,
+      "end": 28.28
+    },
+    {
+      "word": "langit",
+      "start": 28.28,
+      "end": 28.5
+    },
+    {
+      "word": "ini",
+      "start": 28.5,
+      "end": 28.8
+    },
+    {
+      "word": "menarik",
+      "start": 28.8,
+      "end": 29.58
+    },
+    {
+      "word": "muatan",
+      "start": 29.58,
+      "end": 29.88
+    },
+    {
+      "word": "positif",
+      "start": 29.88,
+      "end": 30.46
+    },
+    {
+      "word": "dari",
+      "start": 30.46,
+      "end": 30.74
+    },
+    {
+      "word": "bumi",
+      "start": 30.74,
+      "end": 31.14
+    },
+    {
+      "word": "untuk",
+      "start": 31.14,
+      "end": 31.48
+    },
+    {
+      "word": "naik",
+      "start": 31.48,
+      "end": 31.82
+    },
+    {
+      "word": "ke",
+      "start": 31.82,
+      "end": 32
+    },
+    {
+      "word": "permukaan",
+      "start": 32,
+      "end": 32.48
+    },
+    {
+      "word": "atap,",
+      "start": 32.48,
+      "end": 33.44
+    },
+    {
+      "word": "lalu",
+      "start": 33.44,
+      "end": 33.62
+    },
+    {
+      "word": "berkumpul",
+      "start": 33.62,
+      "end": 34.2
+    },
+    {
+      "word": "rapat",
+      "start": 34.2,
+      "end": 34.7
+    },
+    {
+      "word": "di",
+      "start": 34.7,
+      "end": 35
+    },
+    {
+      "word": "ujung",
+      "start": 35,
+      "end": 35.36
+    },
+    {
+      "word": "runcing",
+      "start": 35.36,
+      "end": 35.92
+    },
+    {
+      "word": "batang",
+      "start": 35.92,
+      "end": 36.32
+    },
+    {
+      "word": "tembaga",
+      "start": 36.32,
+      "end": 36.78
+    },
+    {
+      "word": "yang",
+      "start": 36.78,
+      "end": 37.32
+    },
+    {
+      "word": "disebut",
+      "start": 37.32,
+      "end": 37.84
+    },
+    {
+      "word": "finial.",
+      "start": 37.84,
+      "end": 38.56
+    },
+    {
+      "word": "Begitu",
+      "start": 39.56,
+      "end": 39.98
+    },
+    {
+      "word": "medan",
+      "start": 39.98,
+      "end": 40.4
+    },
+    {
+      "word": "listrik",
+      "start": 40.4,
+      "end": 40.82
+    },
+    {
+      "word": "menembus",
+      "start": 40.82,
+      "end": 41.36
+    },
+    {
+      "word": "batas",
+      "start": 41.36,
+      "end": 41.72
+    },
+    {
+      "word": "udara,",
+      "start": 41.72,
+      "end": 42.94
+    },
+    {
+      "word": "rintisan",
+      "start": 42.94,
+      "end": 43.4
+    },
+    {
+      "word": "muatan",
+      "start": 43.4,
+      "end": 43.8
+    },
+    {
+      "word": "negatif",
+      "start": 43.8,
+      "end": 44.38
+    },
+    {
+      "word": "melangkah",
+      "start": 44.38,
+      "end": 45.06
+    },
+    {
+      "word": "turun",
+      "start": 45.06,
+      "end": 45.52
+    },
+    {
+      "word": "dari",
+      "start": 45.52,
+      "end": 45.82
+    },
+    {
+      "word": "awan,",
+      "start": 45.82,
+      "end": 46.98
+    },
+    {
+      "word": "disambut",
+      "start": 46.98,
+      "end": 47.32
+    },
+    {
+      "word": "pita",
+      "start": 47.32,
+      "end": 47.74
+    },
+    {
+      "word": "muatan",
+      "start": 47.74,
+      "end": 48.16
+    },
+    {
+      "word": "positif",
+      "start": 48.16,
+      "end": 48.72
+    },
+    {
+      "word": "yang",
+      "start": 48.72,
+      "end": 49.12
+    },
+    {
+      "word": "menjulur",
+      "start": 49.12,
+      "end": 49.6
+    },
+    {
+      "word": "naik",
+      "start": 49.6,
+      "end": 49.92
+    },
+    {
+      "word": "dari",
+      "start": 49.92,
+      "end": 50.2
+    },
+    {
+      "word": "ujung",
+      "start": 50.2,
+      "end": 50.5
+    },
+    {
+      "word": "finial.",
+      "start": 50.5,
+      "end": 51.44
+    },
+    {
+      "word": "Saat",
+      "start": 50.96,
+      "end": 52.24
+    },
+    {
+      "word": "keduanya",
+      "start": 52.24,
+      "end": 52.76
+    },
+    {
+      "word": "bertemu,",
+      "start": 52.76,
+      "end": 53.94
+    },
+    {
+      "word": "tercipta",
+      "start": 53.94,
+      "end": 54.48
+    },
+    {
+      "word": "sambaran",
+      "start": 54.48,
+      "end": 54.96
+    },
+    {
+      "word": "balik",
+      "start": 54.96,
+      "end": 55.32
+    },
+    {
+      "word": "berarus",
+      "start": 55.32,
+      "end": 55.96
+    },
+    {
+      "word": "puluhan",
+      "start": 55.96,
+      "end": 56.58
+    },
+    {
+      "word": "ribu",
+      "start": 56.58,
+      "end": 56.96
+    },
+    {
+      "word": "amper",
+      "start": 56.96,
+      "end": 57.26
+    },
+    {
+      "word": "Alih-alih",
+      "start": 58.12,
+      "end": 58.78
+    },
+    {
+      "word": "menghantam",
+      "start": 58.78,
+      "end": 59.24
+    },
+    {
+      "word": "atap,",
+      "start": 59.24,
+      "end": 60.16
+    },
+    {
+      "word": "energi",
+      "start": 60.16,
+      "end": 60.66
+    },
+    {
+      "word": "ini",
+      "start": 60.66,
+      "end": 60.94
+    },
+    {
+      "word": "langsung",
+      "start": 60.94,
+      "end": 61.52
+    },
+    {
+      "word": "terkunci",
+      "start": 61.52,
+      "end": 62.22
+    },
+    {
+      "word": "ke",
+      "start": 62.22,
+      "end": 62.7
+    },
+    {
+      "word": "ujung",
+      "start": 62.7,
+      "end": 63.06
+    },
+    {
+      "word": "tembaga",
+      "start": 63.06,
+      "end": 63.5
+    },
+    {
+      "word": "Arus",
+      "start": 64.4,
+      "end": 64.72
+    },
+    {
+      "word": "raksasa",
+      "start": 64.72,
+      "end": 65.28
+    },
+    {
+      "word": "mengalir",
+      "start": 65.28,
+      "end": 65.76
+    },
+    {
+      "word": "cepat",
+      "start": 65.76,
+      "end": 66.14
+    },
+    {
+      "word": "menuruni",
+      "start": 66.14,
+      "end": 66.78
+    },
+    {
+      "word": "kabel",
+      "start": 66.78,
+      "end": 67.04
+    },
+    {
+      "word": "tembaga",
+      "start": 67.04,
+      "end": 67.52
+    },
+    {
+      "word": "di",
+      "start": 67.52,
+      "end": 67.98
+    },
+    {
+      "word": "sisi",
+      "start": 67.98,
+      "end": 68.32
+    },
+    {
+      "word": "luar",
+      "start": 68.32,
+      "end": 68.66
+    },
+    {
+      "word": "dinding",
+      "start": 68.66,
+      "end": 68.94
+    },
+    {
+      "word": "yang",
+      "start": 68.94,
+      "end": 69.32
+    },
+    {
+      "word": "hambatannya",
+      "start": 69.32,
+      "end": 69.96
+    },
+    {
+      "word": "sangat",
+      "start": 69.96,
+      "end": 70.46
+    },
+    {
+      "word": "rendah",
+      "start": 70.46,
+      "end": 70.82
+    },
+    {
+      "word": "Sementara",
+      "start": 71.62,
+      "end": 72.04
+    },
+    {
+      "word": "itu,",
+      "start": 72.04,
+      "end": 72.94
+    },
+    {
+      "word": "ruang",
+      "start": 72.94,
+      "end": 73.08
+    },
+    {
+      "word": "kerja",
+      "start": 73.08,
+      "end": 73.48
+    },
+    {
+      "word": "dan",
+      "start": 73.48,
+      "end": 73.7
+    },
+    {
+      "word": "instalasi",
+      "start": 73.7,
+      "end": 74.26
+    },
+    {
+      "word": "listrik",
+      "start": 74.26,
+      "end": 74.6
+    },
+    {
+      "word": "di",
+      "start": 74.6,
+      "end": 74.8
+    },
+    {
+      "word": "dalam",
+      "start": 74.8,
+      "end": 75.1
+    },
+    {
+      "word": "rumah",
+      "start": 75.1,
+      "end": 75.36
+    },
+    {
+      "word": "tetap",
+      "start": 75.36,
+      "end": 76.04
+    },
+    {
+      "word": "aman",
+      "start": 76.04,
+      "end": 76.36
+    },
+    {
+      "word": "tak",
+      "start": 76.36,
+      "end": 76.8
+    },
+    {
+      "word": "tersentuh",
+      "start": 76.8,
+      "end": 77.74
+    },
+    {
+      "word": "Dari",
+      "start": 77.32,
+      "end": 78.4
+    },
+    {
+      "word": "dinding",
+      "start": 78.4,
+      "end": 78.62
+    },
+    {
+      "word": "luar,",
+      "start": 78.62,
+      "end": 79.42
+    },
+    {
+      "word": "arus",
+      "start": 79.42,
+      "end": 79.56
+    },
+    {
+      "word": "melewati",
+      "start": 79.56,
+      "end": 79.98
+    },
+    {
+      "word": "bak",
+      "start": 79.98,
+      "end": 80.16
+    },
+    {
+      "word": "kontrol,",
+      "start": 80.16,
+      "end": 81.02
+    },
+    {
+      "word": "lalu",
+      "start": 81.02,
+      "end": 81.16
+    },
+    {
+      "word": "menghujam",
+      "start": 81.16,
+      "end": 81.64
+    },
+    {
+      "word": "lurus",
+      "start": 81.64,
+      "end": 82.02
+    },
+    {
+      "word": "ke",
+      "start": 82.02,
+      "end": 82.2
+    },
+    {
+      "word": "batang",
+      "start": 82.2,
+      "end": 82.4
+    },
+    {
+      "word": "arde",
+      "start": 82.4,
+      "end": 82.76
+    },
+    {
+      "word": "yang",
+      "start": 82.76,
+      "end": 83.1
+    },
+    {
+      "word": "tertanam",
+      "start": 83.1,
+      "end": 83.6
+    },
+    {
+      "word": "jauh",
+      "start": 83.6,
+      "end": 84
+    },
+    {
+      "word": "di",
+      "start": 84,
+      "end": 84.2
+    },
+    {
+      "word": "lapisan",
+      "start": 84.2,
+      "end": 84.48
+    },
+    {
+      "word": "tanah",
+      "start": 84.48,
+      "end": 84.72
+    },
+    {
+      "word": "lembab",
+      "start": 84.72,
+      "end": 84.98
+    },
+    {
+      "word": "Di",
+      "start": 85.9,
+      "end": 86.08
+    },
+    {
+      "word": "dalam",
+      "start": 86.08,
+      "end": 86.36
+    },
+    {
+      "word": "bumi,",
+      "start": 86.36,
+      "end": 87.06
+    },
+    {
+      "word": "energi",
+      "start": 87.06,
+      "end": 87.4
+    },
+    {
+      "word": "listrik",
+      "start": 87.4,
+      "end": 87.72
+    },
+    {
+      "word": "menyebar",
+      "start": 87.72,
+      "end": 88.36
+    },
+    {
+      "word": "ke",
+      "start": 88.36,
+      "end": 88.58
+    },
+    {
+      "word": "segala",
+      "start": 88.58,
+      "end": 88.82
+    },
+    {
+      "word": "arah",
+      "start": 88.82,
+      "end": 89.16
+    },
+    {
+      "word": "hingga",
+      "start": 89.16,
+      "end": 89.68
+    },
+    {
+      "word": "dinetralkan",
+      "start": 89.68,
+      "end": 90.28
+    },
+    {
+      "word": "sepenuhnya",
+      "start": 90.28,
+      "end": 90.8
+    },
+    {
+      "word": "oleh",
+      "start": 90.8,
+      "end": 91.24
+    },
+    {
+      "word": "muatan",
+      "start": 91.24,
+      "end": 91.6
+    },
+    {
+      "word": "tanah",
+      "start": 91.6,
+      "end": 92
+    },
+    {
+      "word": "yang",
+      "start": 92,
+      "end": 92.16
+    },
+    {
+      "word": "luas",
+      "start": 92.16,
+      "end": 92.48
+    },
+    {
+      "word": "Jadi,",
+      "start": 93.9,
+      "end": 94.84
+    },
+    {
+      "word": "penangkal",
+      "start": 94.84,
+      "end": 95.14
+    },
+    {
+      "word": "petir",
+      "start": 95.14,
+      "end": 95.44
+    },
+    {
+      "word": "tidak",
+      "start": 95.44,
+      "end": 95.68
+    },
+    {
+      "word": "melawan",
+      "start": 95.68,
+      "end": 96.04
+    },
+    {
+      "word": "alam",
+      "start": 96.04,
+      "end": 96.36
+    },
+    {
+      "word": "Tiga",
+      "start": 97.14,
+      "end": 97.42
+    },
+    {
+      "word": "bagian",
+      "start": 97.42,
+      "end": 97.72
+    },
+    {
+      "word": "utamanya,",
+      "start": 97.72,
+      "end": 98.8
+    },
+    {
+      "word": "ujung",
+      "start": 98.8,
+      "end": 99.06
+    },
+    {
+      "word": "finial,",
+      "start": 99.06,
+      "end": 100.14
+    },
+    {
+      "word": "kabel",
+      "start": 100.14,
+      "end": 100.32
+    },
+    {
+      "word": "penyalur,",
+      "start": 100.32,
+      "end": 101.26
+    },
+    {
+      "word": "dan",
+      "start": 101.26,
+      "end": 101.4
+    },
+    {
+      "word": "batang",
+      "start": 101.4,
+      "end": 101.66
+    },
+    {
+      "word": "arde,",
+      "start": 101.66,
+      "end": 102.6
+    },
+    {
+      "word": "bekerja",
+      "start": 102.6,
+      "end": 102.86
+    },
+    {
+      "word": "sebagai",
+      "start": 102.86,
+      "end": 103.22
+    },
+    {
+      "word": "jalan",
+      "start": 103.22,
+      "end": 103.6
+    },
+    {
+      "word": "tol",
+      "start": 103.6,
+      "end": 103.72
+    },
+    {
+      "word": "aman",
+      "start": 103.72,
+      "end": 104.04
+    },
+    {
+      "word": "dari",
+      "start": 104.04,
+      "end": 104.54
+    },
+    {
+      "word": "langit",
+      "start": 104.54,
+      "end": 104.98
+    },
+    {
+      "word": "ke",
+      "start": 104.98,
+      "end": 105.3
+    },
+    {
+      "word": "bumi",
+      "start": 105.3,
+      "end": 105.56
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0,
+      "end": 5.66,
+      "text": " Banyak orang mengira penangkal petir bertugas menolak petir menjauh dari bangunan.",
+      "tokens": [
+        50365,
+        363,
+        23031,
+        17481,
+        15330,
+        4271,
+        3435,
+        656,
+        19990,
+        3817,
+        347,
+        50098,
+        697,
+        296,
+        1706,
+        401,
+        514,
+        3817,
+        347,
+        1706,
+        73,
+        1459,
+        71,
+        15597,
+        8550,
+        409,
+        282,
+        13,
+        50648
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.083242156,
+      "compression_ratio": 1.5821596,
+      "no_speech_prob": 0.017303467
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.46,
+      "end": 12.82,
+      "text": " Faktanya, ia justru menyediakan jalur paling mudah agar petir bisa lewat dengan aman.",
+      "tokens": [
+        50688,
+        479,
+        5886,
+        8791,
+        11,
+        20721,
+        445,
+        894,
+        46975,
+        10323,
+        14910,
+        43089,
+        374,
+        49626,
+        8933,
+        545,
+        623,
+        289,
+        3817,
+        347,
+        14386,
+        476,
+        44824,
+        13877,
+        42943,
+        13,
+        51006
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.083242156,
+      "compression_ratio": 1.5821596,
+      "no_speech_prob": 0.017303467
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 13.92,
+      "end": 19.52,
+      "text": " Saat badai terbentuk, pergerakan es di dalam awan memisahkan muatan listrik.",
+      "tokens": [
+        51061,
+        6299,
+        267,
+        1578,
+        1301,
+        1796,
+        65,
+        317,
+        2034,
+        11,
+        680,
+        1321,
+        14910,
+        785,
+        1026,
+        23063,
+        1714,
+        282,
+        1334,
+        271,
+        545,
+        5225,
+        2992,
+        25649,
+        1329,
+        14456,
+        13,
+        51341
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.083242156,
+      "compression_ratio": 1.5821596,
+      "no_speech_prob": 0.017303467
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 20.439999,
+      "end": 26.38,
+      "text": " Muatan positif terdorong ke puncak, sementara muatan negatif menumpuk padat di dasar awan.",
+      "tokens": [
+        51387,
+        15601,
+        25649,
+        11218,
+        351,
+        1796,
+        67,
+        284,
+        556,
+        803,
+        4468,
+        27481,
+        11,
+        369,
+        518,
+        2419,
+        2992,
+        25649,
+        2485,
+        36850,
+        1706,
+        1420,
+        2034,
+        6887,
+        267,
+        1026,
+        1482,
+        289,
+        1714,
+        282,
+        13,
+        51684
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.083242156,
+      "compression_ratio": 1.5821596,
+      "no_speech_prob": 0.017303467
+    },
+    {
+      "id": 4,
+      "seek": 2638,
+      "start": 26.38,
+      "end": 38.579998,
+      "text": " Muatan negatif di langit ini menarik muatan positif dari bumi untuk naik ke permukaan atap, lalu berkumpul rapat di ujung runcing batang tembaga yang disebut finial.",
+      "tokens": [
+        50365,
+        15601,
+        25649,
+        2485,
+        36850,
+        1026,
+        2265,
+        270,
+        7408,
+        1706,
+        289,
+        1035,
+        2992,
+        25649,
+        11218,
+        351,
+        15597,
+        13309,
+        72,
+        12711,
+        1667,
+        1035,
+        803,
+        4784,
+        13599,
+        282,
+        412,
+        569,
+        11,
+        287,
+        4929,
+        5948,
+        74,
+        1420,
+        425,
+        5099,
+        267,
+        1026,
+        344,
+        29773,
+        1190,
+        2175,
+        7362,
+        656,
+        1383,
+        65,
+        9286,
+        5581,
+        3814,
+        5955,
+        962,
+        831,
+        13,
+        50975
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.06707609,
+      "compression_ratio": 1.6943005,
+      "no_speech_prob": 0.12225342
+    },
+    {
+      "id": 5,
+      "seek": 2638,
+      "start": 39.059998,
+      "end": 50.96,
+      "text": " Begitu medan listrik menembus batas udara, rintisan muatan negatif melangkah turun dari awan, disambut pita muatan positif yang menjulur naik dari ujung finial.",
+      "tokens": [
+        50999,
+        879,
+        70,
+        6380,
+        1205,
+        282,
+        1329,
+        14456,
+        1706,
+        443,
+        21441,
+        7362,
+        296,
+        11727,
+        2419,
+        11,
+        367,
+        686,
+        14804,
+        2992,
+        25649,
+        2485,
+        36850,
+        4795,
+        656,
+        37605,
+        3243,
+        409,
+        15597,
+        1714,
+        282,
+        11,
+        717,
+        2173,
+        325,
+        280,
+        2786,
+        2992,
+        25649,
+        11218,
+        351,
+        5581,
+        1706,
+        73,
+        425,
+        374,
+        1667,
+        1035,
+        15597,
+        344,
+        29773,
+        962,
+        831,
+        13,
+        51594
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.06707609,
+      "compression_ratio": 1.6943005,
+      "no_speech_prob": 0.12225342
+    },
+    {
+      "id": 6,
+      "seek": 5096,
+      "start": 50.96,
+      "end": 57.32,
+      "text": " Saat keduanya bertemu, tercipta sambaran balik berarus puluhan ribu amper",
+      "tokens": [
+        50365,
+        6299,
+        267,
+        350,
+        22938,
+        8791,
+        50098,
+        37552,
+        11,
+        1796,
+        537,
+        47366,
+        47822,
+        17142,
+        3119,
+        1035,
+        5948,
+        31241,
+        8331,
+        24729,
+        9162,
+        84,
+        669,
+        610,
+        50683
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07002841,
+      "compression_ratio": 1.5990566,
+      "no_speech_prob": 0.017959595
+    },
+    {
+      "id": 7,
+      "seek": 5096,
+      "start": 57.32,
+      "end": 63.52,
+      "text": " Alih-alih menghantam atap, energi ini langsung terkunci ke ujung tembaga",
+      "tokens": [
+        50683,
+        967,
+        4247,
+        12,
+        304,
+        4247,
+        15330,
+        71,
+        394,
+        335,
+        412,
+        569,
+        11,
+        2043,
+        7834,
+        7408,
+        2265,
+        32052,
+        1796,
+        74,
+        11228,
+        803,
+        344,
+        29773,
+        1383,
+        65,
+        9286,
+        50993
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07002841,
+      "compression_ratio": 1.5990566,
+      "no_speech_prob": 0.017959595
+    },
+    {
+      "id": 8,
+      "seek": 5096,
+      "start": 63.52,
+      "end": 70.88,
+      "text": " Arus raksasa mengalir cepat menuruni kabel tembaga di sisi luar dinding yang hambatannya sangat rendah",
+      "tokens": [
+        50993,
+        1587,
+        301,
+        367,
+        5461,
+        9994,
+        15330,
+        304,
+        347,
+        45026,
+        267,
+        1706,
+        374,
+        24307,
+        350,
+        18657,
+        1383,
+        65,
+        9286,
+        1026,
+        262,
+        8021,
+        10438,
+        289,
+        274,
+        9245,
+        5581,
+        25172,
+        267,
+        24225,
+        31917,
+        6125,
+        545,
+        51361
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07002841,
+      "compression_ratio": 1.5990566,
+      "no_speech_prob": 0.017959595
+    },
+    {
+      "id": 9,
+      "seek": 5096,
+      "start": 71.28,
+      "end": 77.32,
+      "text": " Sementara itu, ruang kerja dan instalasi listrik di dalam rumah tetap aman tak tersentuh",
+      "tokens": [
+        51381,
+        318,
+        1712,
+        2419,
+        9032,
+        11,
+        5420,
+        656,
+        19377,
+        2938,
+        3277,
+        34059,
+        8483,
+        1329,
+        14456,
+        1026,
+        23063,
+        44988,
+        23319,
+        569,
+        42943,
+        991,
+        256,
+        433,
+        317,
+        3232,
+        51683
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07002841,
+      "compression_ratio": 1.5990566,
+      "no_speech_prob": 0.017959595
+    },
+    {
+      "id": 10,
+      "seek": 7732,
+      "start": 77.32,
+      "end": 85.04,
+      "text": " Dari dinding luar, arus melewati bak kontrol, lalu menghujam lurus ke batang arde yang tertanam jauh di lapisan tanah lembab",
+      "tokens": [
+        50365,
+        413,
+        3504,
+        274,
+        9245,
+        10438,
+        289,
+        11,
+        594,
+        301,
+        385,
+        306,
+        86,
+        6908,
+        5657,
+        14373,
+        6623,
+        11,
+        287,
+        4929,
+        15330,
+        71,
+        4579,
+        335,
+        35583,
+        301,
+        803,
+        7362,
+        656,
+        594,
+        1479,
+        5581,
+        38726,
+        282,
+        335,
+        361,
+        1459,
+        71,
+        1026,
+        13214,
+        14804,
+        7603,
+        545,
+        7495,
+        24301,
+        50751
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.065366946,
+      "compression_ratio": 1.6378601,
+      "no_speech_prob": 0.0033054352
+    },
+    {
+      "id": 11,
+      "seek": 7732,
+      "start": 85.04,
+      "end": 92.52,
+      "text": " Di dalam bumi, energi listrik menyebar ke segala arah hingga dinetralkan sepenuhnya oleh muatan tanah yang luas",
+      "tokens": [
+        50751,
+        8789,
+        23063,
+        13309,
+        72,
+        11,
+        2043,
+        7834,
+        1329,
+        14456,
+        1706,
+        1200,
+        5356,
+        803,
+        3896,
+        5159,
+        15186,
+        71,
+        24895,
+        3680,
+        3791,
+        27965,
+        667,
+        282,
+        369,
+        5200,
+        3232,
+        7457,
+        50051,
+        2992,
+        25649,
+        7603,
+        545,
+        5581,
+        10438,
+        296,
+        51125
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.065366946,
+      "compression_ratio": 1.6378601,
+      "no_speech_prob": 0.0033054352
+    },
+    {
+      "id": 12,
+      "seek": 7732,
+      "start": 92.52,
+      "end": 96.38,
+      "text": " Jadi, penangkal petir tidak melawan alam",
+      "tokens": [
+        51125,
+        21662,
+        11,
+        3435,
+        656,
+        19990,
+        3817,
+        347,
+        18943,
+        4795,
+        41814,
+        419,
+        335,
+        51318
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.065366946,
+      "compression_ratio": 1.6378601,
+      "no_speech_prob": 0.0033054352
+    },
+    {
+      "id": 13,
+      "seek": 7732,
+      "start": 96.659996,
+      "end": 105.88,
+      "text": " Tiga bagian utamanya, ujung finial, kabel penyalur, dan batang arde, bekerja sebagai jalan tol aman dari langit ke bumi",
+      "tokens": [
+        51332,
+        314,
+        9900,
+        3411,
+        952,
+        2839,
+        335,
+        8791,
+        11,
+        344,
+        29773,
+        962,
+        831,
+        11,
+        350,
+        18657,
+        3435,
+        7265,
+        374,
+        11,
+        3277,
+        7362,
+        656,
+        594,
+        1479,
+        11,
+        312,
+        5767,
+        2938,
+        48246,
+        361,
+        14163,
+        281,
+        75,
+        42943,
+        15597,
+        2265,
+        270,
+        803,
+        13309,
+        72,
+        51793
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.065366946,
+      "compression_ratio": 1.6378601,
+      "no_speech_prob": 0.0033054352
+    }
+  ]
+}
