@@ -38,10 +38,10 @@ export function createStormAndPhysics(textures) {
   for (let i = 0; i < 24; i++) {
     const isTop = i >= 14;
     const mat = new THREE.MeshStandardMaterial({
-      color: isTop ? '#9CAAB8' : '#3C4A5C',
+      color: isTop ? '#B0C0D0' : '#5E7085',
       emissive: '#385888',
       emissiveIntensity: 0.0,
-      roughness: 0.96,
+      roughness: 0.94,
       metalness: 0.0,
     });
     const m = new THREE.Mesh(puffGeo, mat);
@@ -84,7 +84,7 @@ export function createStormAndPhysics(textures) {
   // 3. Charge Particles (- cyan in cloud base, + coral on roof & finial)
   const negCount = 90;
   const posCount = 90;
-  const chargeGeo = new THREE.PlaneGeometry(0.32, 0.32);
+  const chargeGeo = new THREE.PlaneGeometry(0.22, 0.22);
   const negMat = new THREE.MeshBasicMaterial({
     map: textures.glowSprite,
     color: PALETTE.negCharge,
@@ -122,12 +122,12 @@ export function createStormAndPhysics(textures) {
   const cloudOrigin = new THREE.Vector3(0.35, 17.4, 0.15);
   const meetPoint = new THREE.Vector3(0.05, 12.15, 0.25);
 
-  const leaderPts = buildFractalPath(cloudOrigin, meetPoint, 18, 0.85, 2024);
-  const streamerPts = buildFractalPath(TIP_POS.clone(), meetPoint, 8, 0.22, 3035);
+  const leaderPts = buildFractalPath(cloudOrigin, meetPoint, 14, 0.48, 2027);
+  const streamerPts = buildFractalPath(TIP_POS.clone(), meetPoint, 7, 0.16, 3035);
   const fullStrikePts = [...leaderPts.slice(0, -1), ...streamerPts.slice().reverse()];
 
   // Pre-build full return stroke meshes (core + outer halo) toggled/scaled cleanly without per-frame allocations
-  const strikeCurve = new THREE.CatmullRomCurve3(fullStrikePts);
+  const strikeCurve = new THREE.CatmullRomCurve3(fullStrikePts, false, 'centripetal', 0.15);
   const strikeCoreMesh = new THREE.Mesh(
     new THREE.TubeGeometry(strikeCurve, 72, 0.068, 8, false),
     new THREE.MeshBasicMaterial({ color: '#FFFFFF', transparent: true, opacity: 0.0, depthWrite: false })
@@ -219,7 +219,9 @@ export function createStormAndPhysics(textures) {
         p.position.x = d.baseX + sign * splitGap + Math.sin(t * 0.25 + d.phase) * 0.35;
         p.position.y = d.baseY + Math.cos(t * 0.32 + d.phase) * 0.14;
         p.material.emissiveIntensity =
-          state.distantFlash * (d.isTop ? 0.45 : 0.95) + state.strikeFlash * 0.85;
+          (1.0 - state.stormAmt * 0.65) * 0.28 +
+          state.distantFlash * (d.isTop ? 0.45 : 0.95) +
+          state.strikeFlash * 0.85;
       }
 
       // Rain streaks
@@ -244,8 +246,8 @@ export function createStormAndPhysics(textures) {
       negMesh.visible = chargeVis > 0.01;
       posMesh.visible = chargeVis > 0.01;
       if (chargeVis > 0.01) {
-        negMat.opacity = chargeVis * 0.85;
-        posMat.opacity = chargeVis * 0.85;
+        negMat.opacity = chargeVis * 0.68;
+        posMat.opacity = chargeVis * 0.62;
         const gather = smoothstep(28.0, 38.0, t);
         for (let i = 0; i < negCount; i++) {
           const s = negSeeds[i];

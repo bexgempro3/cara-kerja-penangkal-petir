@@ -131,9 +131,9 @@ export function createDioramaWorld(textures) {
     group.add(step);
   }
 
-  // 4. Backyard Tree (swaying in wind) at x = -4.05, z = -1.75
+  // 4. Backyard Tree (swaying in wind) at x = -4.45, z = -2.15 (clear of cutaway wall)
   const treePivot = new THREE.Group();
-  treePivot.position.set(-4.05, 0.0, -1.75);
+  treePivot.position.set(-4.45, 0.0, -2.15);
 
   const trunkMat = new THREE.MeshStandardMaterial({ color: '#5A4132', roughness: 0.92 });
   const trunkCurve = new THREE.CatmullRomCurve3([
@@ -157,10 +157,10 @@ export function createDioramaWorld(textures) {
   const leafRng = mulberry32(828);
   for (let i = 0; i < leafCount; i++) {
     const a = (i / leafCount) * Math.PI * 2;
-    const rad = i < 4 ? 0.35 : 0.95 + leafRng() * 0.55;
-    const ly = i < 4 ? 0.95 + leafRng() * 0.4 : (leafRng() - 0.35) * 1.1;
+    const rad = i < 4 ? 0.28 : 0.72 + leafRng() * 0.35;
+    const ly = i < 4 ? 0.85 + leafRng() * 0.35 : (leafRng() - 0.35) * 0.95;
     dummy.position.set(Math.cos(a) * rad, ly, Math.sin(a) * rad);
-    const s = 0.72 + leafRng() * 0.55;
+    const s = 0.62 + leafRng() * 0.42;
     dummy.scale.set(s, s * 0.82, s);
     dummy.rotation.set(leafRng(), leafRng(), leafRng());
     dummy.updateMatrix();
@@ -179,7 +179,7 @@ export function createDioramaWorld(textures) {
     new THREE.MeshBasicMaterial({ map: textures.contactShadow, transparent: true, depthWrite: false, opacity: 0.75 })
   );
   treeShadow.rotation.x = -Math.PI / 2;
-  treeShadow.position.set(-4.05, 0.012, -1.75);
+  treeShadow.position.set(-4.45, 0.012, -2.15);
   group.add(treeShadow);
 
   return {

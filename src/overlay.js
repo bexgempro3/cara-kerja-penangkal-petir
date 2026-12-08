@@ -112,8 +112,8 @@ export function createOverlay(canvas, cues) {
         drawCallout(
           ctx,
           projectToScreen(ANCHORS.tip, camera, W, H),
-          72,
-          -42,
+          58,
+          -92,
           'FINIAL TEMBAGA',
           'TITIK KONSENTRASI MEDAN (+)',
           aFinial,

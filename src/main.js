@@ -66,7 +66,7 @@ export async function initFilm() {
   scene.add(hemiLight);
 
   const keyLight = new THREE.DirectionalLight('#FFE4C4', 2.2);
-  keyLight.position.set(14, 22, 16);
+  keyLight.position.set(16, 34, 20);
   keyLight.castShadow = true;
   keyLight.shadow.mapSize.set(2048, 2048);
   keyLight.shadow.camera.near = 2;
@@ -169,19 +169,19 @@ export async function initFilm() {
     keyLight.intensity = 2.4;
     hemiLight.intensity = 0.75;
 
-    let center = new THREE.Vector3(0, 10.1, 0.25);
-    let dist = 2.8;
+    let center = new THREE.Vector3(0, 10.15, 0.25);
+    let dist = 3.3;
     if (asset === 'grounding_assembly') {
       lightning.finialGroup.visible = false;
       lightning.groundingGroup.visible = true;
-      center.set(2.8, -2.0, 3.0);
-      dist = 6.2;
-      studioFloor.position.set(2.8, -5.4, 3.0);
+      center.set(2.75, -2.2, 3.2);
+      dist = 8.4;
+      studioFloor.position.set(2.75, -5.4, 3.2);
     } else {
       lightning.finialGroup.visible = true;
       lightning.groundingGroup.visible = true;
-      center.set(0.0, 10.1, 0.25);
-      dist = 2.6;
+      center.set(0.0, 10.15, 0.25);
+      dist = 3.3;
       studioFloor.position.set(0.0, 9.0, 0.25);
     }
 
@@ -189,13 +189,19 @@ export async function initFilm() {
       front: [0, 0.15, dist],
       'three-quarter': [dist * 0.72, dist * 0.35, dist * 0.72],
       side: [dist, 0.15, 0],
-      detail: [dist * 0.32, 0.45, dist * 0.45],
+      detail: asset === 'grounding_assembly' ? [0.85, 0.75, 1.4] : [0.55, 0.85, 0.85],
     };
+    const tgt =
+      view === 'detail'
+        ? asset === 'grounding_assembly'
+          ? new THREE.Vector3(3.22, 0.12, 1.35)
+          : new THREE.Vector3(0.0, 10.72, 0.25)
+        : center;
     const off = viewOffsets[view] || viewOffsets['three-quarter'];
     camera.fov = 38;
     camera.updateProjectionMatrix();
-    camera.position.set(center.x + off[0], center.y + off[1], center.z + off[2]);
-    camera.lookAt(center);
+    camera.position.set(tgt.x + off[0], tgt.y + off[1], tgt.z + off[2]);
+    camera.lookAt(tgt);
 
     renderer.render(scene, camera);
     const hudCtx = hudCanvas.getContext('2d');

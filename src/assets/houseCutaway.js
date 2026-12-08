@@ -249,14 +249,13 @@ export function createHouseCutaway(textures) {
   frontGable.castShadow = true;
   group.add(frontGable);
 
-  // Ridge cap tiles
+  // Ridge cap tiles (running along Z-axis from z=-2.97 to z=+2.97)
   const ridgeCap = new THREE.Mesh(
-    new THREE.CylinderGeometry(0.14, 0.14, roofDepth + 0.04, 12, 1, false, 0, Math.PI),
+    new THREE.CylinderGeometry(0.15, 0.15, roofDepth + 0.04, 12, 1, false, -Math.PI / 2, Math.PI),
     roofMat
   );
   ridgeCap.rotation.x = Math.PI / 2;
-  ridgeCap.rotation.z = Math.PI / 2;
-  ridgeCap.position.set(0, 9.08, 0);
+  ridgeCap.position.set(0, 9.06, 0);
   group.add(ridgeCap);
 
   return {
