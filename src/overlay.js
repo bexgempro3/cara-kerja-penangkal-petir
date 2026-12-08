@@ -38,9 +38,11 @@ function drawCallout(ctx, pt, dx, dy, label, sub, alpha, accentColor) {
   ctx.save();
   ctx.globalAlpha = clamp(alpha, 0, 1);
 
-  const ex = clamp(pt.x + dx, 24, 720 - 24);
-  const ey = clamp(pt.y + dy, 48, 1080);
   const alignRight = dx < 0;
+  const minX = alignRight ? 230 : 24;
+  const maxX = alignRight ? 720 - 24 : 720 - 230;
+  const ex = clamp(pt.x + dx, minX, maxX);
+  const ey = clamp(pt.y + dy, 48, 1080);
   const elbowX = ex + (alignRight ? -18 : 18);
 
   // Thin 1.5px leader line + dot
@@ -122,6 +124,7 @@ export function createOverlay(canvas, cues) {
       }
 
       // Konduktor Penyalur & Interior Aman (S6 & S9)
+      const isS9 = t >= 93.6;
       const aCond =
         smoothstep(65.5, 66.3, t) * (1 - smoothstep(71.5, 72.3, t)) +
         smoothstep(99.2, 100.0, t) * (1 - smoothstep(104.5, 105.5, t));
@@ -129,8 +132,8 @@ export function createOverlay(canvas, cues) {
         drawCallout(
           ctx,
           projectToScreen(ANCHORS.conductor, camera, W, H),
-          -85,
-          -50,
+          isS9 ? 46 : -85,
+          isS9 ? -38 : -50,
           'KONDUKTOR PENYALUR',
           'HAMBATAN SANGAT RENDAH',
           aCond,
